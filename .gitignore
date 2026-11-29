@@ -1,0 +1,50 @@
+# Unity generated data and local editor state
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE and generated project files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Build outputs
+*.apk
+*.aab
+*.app
+*.exe
+*.framework
+*.unitypackage
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local credentials and agent/editor environment configuration
+.aws/
+.codex/
+.agents/
+.env
+.env.*
+!.env.example

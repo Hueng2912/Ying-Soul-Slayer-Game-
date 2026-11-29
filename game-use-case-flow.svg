@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101522"/><stop offset="1" stop-color="#211326"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d6d"/><stop offset="1" stop-color="#ff9f43"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#aeb8ce"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#ff647c"/>
+    </marker>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#f5f6fb}
+      .title{font-size:38px;font-weight:800;letter-spacing:1px}
+      .subtitle{font-size:17px;fill:#aeb8ce}
+      .label{font-size:18px;font-weight:700}
+      .small{font-size:15px;fill:#cbd2e2}
+      .node{fill:#202a3d;stroke:#54617c;stroke-width:2}
+      .accent{fill:#392335;stroke:#ff647c;stroke-width:2}
+      .good{fill:#163b36;stroke:#51d6a3;stroke-width:2}
+      .decision{fill:#302b44;stroke:#b69cff;stroke-width:2}
+      .line{fill:none;stroke:#aeb8ce;stroke-width:3;marker-end:url(#arrow)}
+      .redline{fill:none;stroke:#ff647c;stroke-width:3;marker-end:url(#arrowRed)}
+      .tag{font-size:14px;font-weight:700;fill:#ffd27b}
+    </style>
+  </defs>
+  <rect width="1600" height="1050" fill="url(#bg)"/>
+  <circle cx="1380" cy="110" r="210" fill="#ff4d6d" opacity=".045"/>
+  <circle cx="130" cy="900" r="240" fill="#8b72ff" opacity=".04"/>
+  <text x="800" y="62" text-anchor="middle" class="title">YING: THE SOUL SLAYER</text>
+  <text x="800" y="94" text-anchor="middle" class="subtitle">GAME USE CASE FLOW</text>
+  <rect x="70" y="125" width="1460" height="590" rx="26" fill="#141c2a" stroke="#303a50" stroke-width="2"/>
+  <text x="100" y="160" class="tag">MAIN GAMEPLAY</text>
+
+  <!-- Main path -->
+  <rect x="110" y="205" width="210" height="76" rx="18" class="node"/>
+  <text x="215" y="250" text-anchor="middle" class="label">Home Page</text>
+  <rect x="405" y="205" width="210" height="76" rx="18" class="node"/>
+  <text x="510" y="250" text-anchor="middle" class="label">Start Gameplay</text>
+  <rect x="700" y="205" width="210" height="76" rx="18" class="node"/>
+  <text x="805" y="250" text-anchor="middle" class="label">Wave Countdown</text>
+  <rect x="995" y="205" width="230" height="76" rx="18" class="accent"/>
+  <text x="1110" y="238" text-anchor="middle" class="label">Fight Enemies</text>
+  <text x="1110" y="260" text-anchor="middle" class="small">Move • Aim • Attack • Skills</text>
+  <path d="M320 243H400" class="line"/><text x="360" y="230" text-anchor="middle" class="tag">PLAY</text>
+  <path d="M615 243H695" class="line"/>
+  <path d="M910 243H990" class="line"/>
+
+  <polygon points="1350,194 1430,243 1350,292 1270,243" class="decision"/>
+  <text x="1350" y="239" text-anchor="middle" class="small">Player</text>
+  <text x="1350" y="258" text-anchor="middle" class="small">defeated?</text>
+  <path d="M1225 243H1265" class="line"/>
+
+  <!-- defeat branch -->
+  <rect x="1270" y="355" width="160" height="68" rx="16" class="accent"/>
+  <text x="1350" y="396" text-anchor="middle" class="label">Defeat Screen</text>
+  <path d="M1350 292V350" class="redline"/><text x="1370" y="327" class="tag">YES</text>
+  <rect x="1095" y="485" width="170" height="66" rx="16" class="node"/>
+  <text x="1180" y="525" text-anchor="middle" class="label">Retry</text>
+  <rect x="1320" y="485" width="170" height="66" rx="16" class="node"/>
+  <text x="1405" y="525" text-anchor="middle" class="label">Home Page</text>
+  <path d="M1300 423L1200 480" class="line"/><text x="1235" y="452" class="tag">RETRY</text>
+  <path d="M1400 423L1405 480" class="line"/><text x="1430" y="457" class="tag">HOME</text>
+  <path d="M1180 485V315H510V286" class="line"/>
+  <path d="M1405 551V620H215V286" class="line"/>
+
+  <!-- survival branch -->
+  <polygon points="1110,355 1200,410 1110,465 1020,410" class="decision"/>
+  <text x="1110" y="406" text-anchor="middle" class="small">All enemies</text>
+  <text x="1110" y="425" text-anchor="middle" class="small">defeated?</text>
+  <path d="M1110 281V350" class="line"/><text x="1130" y="325" class="tag">NO</text>
+  <path d="M1020 410H960V244H990" class="line"/>
+  <text x="975" y="395" class="tag">NO</text>
+
+  <rect x="805" y="500" width="220" height="72" rx="18" class="good"/>
+  <text x="915" y="531" text-anchor="middle" class="label">Heal Player 25%</text>
+  <text x="915" y="552" text-anchor="middle" class="small">after every cleared wave</text>
+  <path d="M1110 465V535H1030" class="line"/><text x="1128" y="495" class="tag">YES</text>
+
+  <polygon points="650,485 735,535 650,585 565,535" class="decision"/>
+  <text x="650" y="531" text-anchor="middle" class="small">Wave 5</text>
+  <text x="650" y="550" text-anchor="middle" class="small">or 10?</text>
+  <path d="M805 536H740" class="line"/>
+
+  <rect x="375" y="500" width="160" height="72" rx="18" class="accent"/>
+  <text x="455" y="532" text-anchor="middle" class="label">Boss Fight</text>
+  <text x="455" y="553" text-anchor="middle" class="small">Wave 10 boss dashes</text>
+  <path d="M565 535H540" class="redline"/><text x="545" y="515" class="tag">YES</text>
+  <path d="M650 585V640H455V577" class="line"/>
+  <text x="665" y="615" class="tag">BOSS DEFEATED</text>
+  <path d="M565 535H545" class="line"/>
+  <text x="553" y="565" class="tag">NO</text>
+
+  <polygon points="180,485 265,535 180,585 95,535" class="decision"/>
+  <text x="180" y="531" text-anchor="middle" class="small">Wave 10</text>
+  <text x="180" y="550" text-anchor="middle" class="small">complete?</text>
+  <path d="M375 536H270" class="line"/><text x="300" y="520" class="tag">CONTINUE</text>
+  <rect x="80" y="620" width="200" height="70" rx="18" class="good"/>
+  <text x="180" y="663" text-anchor="middle" class="label">Victory Screen</text>
+  <path d="M180 585V615" class="line"/><text x="198" y="608" class="tag">YES</text>
+  <path d="M180 485V340H805V286" class="line"/><text x="195" y="472" class="tag">NO: NEXT WAVE</text>
+
+  <!-- Pause and victory actions -->
+  <rect x="70" y="755" width="710" height="230" rx="26" fill="#141c2a" stroke="#303a50" stroke-width="2"/>
+  <text x="100" y="795" class="tag">PAUSE (ANY TIME DURING GAMEPLAY)</text>
+  <rect x="120" y="835" width="170" height="64" rx="16" class="node"/>
+  <text x="205" y="875" text-anchor="middle" class="label">Press ESC</text>
+  <rect x="355" y="835" width="180" height="64" rx="16" class="decision"/>
+  <text x="445" y="875" text-anchor="middle" class="label">Pause Menu</text>
+  <rect x="590" y="815" width="145" height="55" rx="14" class="good"/>
+  <text x="662" y="850" text-anchor="middle" class="label">Resume</text>
+  <rect x="590" y="890" width="145" height="55" rx="14" class="node"/>
+  <text x="662" y="925" text-anchor="middle" class="label">Home</text>
+  <path d="M290 867H350" class="line"/><path d="M535 855H585" class="line"/><path d="M535 880L585 917" class="line"/>
+
+  <rect x="820" y="755" width="710" height="230" rx="26" fill="#141c2a" stroke="#303a50" stroke-width="2"/>
+  <text x="850" y="795" class="tag">AFTER VICTORY</text>
+  <rect x="890" y="835" width="210" height="66" rx="16" class="good"/>
+  <text x="995" y="877" text-anchor="middle" class="label">Victory Screen</text>
+  <rect x="1200" y="815" width="220" height="55" rx="14" class="node"/>
+  <text x="1310" y="850" text-anchor="middle" class="label">Try Again</text>
+  <rect x="1200" y="890" width="220" height="55" rx="14" class="node"/>
+  <text x="1310" y="925" text-anchor="middle" class="label">Home Page</text>
+  <path d="M1100 858H1195" class="line"/><path d="M1100 878L1195 918" class="line"/>
+  <text x="800" y="1022" text-anchor="middle" class="subtitle">Win by clearing all 10 waves • Defeat ends the run • Heal 25% after each wave</text>
+</svg>
